@@ -1,0 +1,27 @@
+# Environments
+.env
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
+
+# Databases
+*.db
+*.sqlite3
+
+# OS files
+Thumbs.db
+ehthumbs.db
+desktop.ini

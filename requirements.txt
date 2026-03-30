@@ -1,0 +1,14 @@
+flask
+flask-cors
+sqlalchemy
+bcrypt
+passlib[bcrypt]
+python-multipart
+scikit-learn
+opencv-python
+numpy
+mediapipe
+pymysql
+cryptography
+python-dotenv
+gunicorn
